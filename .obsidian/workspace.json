@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "0ac327d33b33ce6a",
+        "id": "912c8d71680fd88a",
         "type": "tabs",
         "children": [
           {
-            "id": "94dd7b2e850284dd",
+            "id": "2d5c188cf55e6f20",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "JAVA STREAMS/02 STREAMS CODE EXAMPLE.md",
+                "file": "LAMBDA EXPRESSIONS.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "02 STREAMS CODE EXAMPLE"
+              "title": "LAMBDA EXPRESSIONS"
             }
           }
         ]
@@ -191,16 +191,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "94dd7b2e850284dd",
+  "active": "2d5c188cf55e6f20",
   "lastOpenFiles": [
+    "28-12.md",
+    "LAMBDA EXPRESSIONS.md",
     "JAVA STREAMS/01 STREAMS.md",
+    "JAVA STREAMS/03 PARALLEL STREAMS.md",
+    "JAVA STREAMS/02 STREAMS CODE EXAMPLE.md",
+    "Java_Backend_Study_Plan_BW.pdf",
     "JAVA STREAMS/Pasted image 20261228172105.png",
     "JAVA STREAMS/Pasted image 20261228172255.png",
-    "JAVA STREAMS/02 STREAMS CODE EXAMPLE.md",
     "JAVA STREAMS",
     "JAVA STREAMS/Pasted image 20261228172228.png",
     "JAVA STREAMS/Pasted image 20261228172147.png",
-    "28-12.md",
     "LEARN AGAIN/FROM BACKEND FROM 1st/06 HTTP.md",
     "LEARN AGAIN/FROM BACKEND FROM 1st/05 CORS.md",
     "LEARN AGAIN/FROM BACKEND FROM 1st/04 NGINX.md",
@@ -224,7 +227,6 @@
     "01 JAVA NOTES/00 JVM, JRE, JDK/JDK.md",
     "01 JAVA NOTES/00 JVM, JRE, JDK/JAR, WAR, .m2 Folder and Servlet.md",
     "COMMON NOTES/02 BASIC OF TOMCAT.md",
-    "AUTHENTICATION & AUTHORIZATION/AUTHENTICATION/000.md",
     "01.1 SPRINGBOOT",
     "AUTHENTICATION & AUTHORIZATION/AUTHENTICATION/2026-12-06_18-15-03.png",
     "AUTHENTICATION & AUTHORIZATION/AUTHENTICATION/Pasted image 20261206195416.png",
@@ -237,7 +239,6 @@
     "LEARN AGAIN",
     "COMMON NOTES",
     "03 DOCKER",
-    "04 KAFKA",
     "Untitled.canvas"
   ]
 }
